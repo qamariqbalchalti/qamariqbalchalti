@@ -60,6 +60,7 @@ I'm **Qamar Iqbal**, a **Cyber Security student at COMSATS University Islamabad*
 |---|---|---|
 | 🔐 [**Password Strength Checker**](https://github.com/qamariqbalchalti/password-strength-checker) | Scores any password 0–100, estimates entropy and crack time, detects common/leaked passwords and bad patterns, and gives plain-language tips to fix them | Python |
 | 🛡️ [**PyPort Scanner**](https://github.com/qamariqbalchalti/pyport-scanner) | Beginner-friendly multi-threaded TCP port scanner for learning how networks expose services — with a clear ethical-use guide for defenders | Python |
+| 🚨 [**Auth Log Analyzer**](https://github.com/qamariqbalchalti/auth-log-analyzer) | Blue-team log analysis for Linux `auth.log` — sliding-window SSH brute-force detection, top attacker IPs, targeted users and sudo audit, with text/JSON/CSV reports | Python |
 | 🎬 [**Movie Management System**](https://github.com/qamariqbalchalti/Movie-Management-System) | CineStar movie booking system — browsing, ticket booking and admin/customer management with a database back end | Java · MongoDB |
 | 🚌 [**Tour Management System — QR Tours**](https://github.com/qamariqbalchalti/Tour-Managment-System-QR-Tours-) | Tour package and booking management with a Swing GUI, file-based persistence and full OOP design | Java |
 
